@@ -1,0 +1,14 @@
+{
+  "name": "or3-theme-cyberpunk",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Development-only OR3 Chat Cyberpunk theme archive source",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build:zip": "node scripts/build-zip.mjs",
+    "check:archive": "node scripts/build-zip.mjs --check-only"
+  }
+}
